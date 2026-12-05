@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký - CLB Tin học Trẻ</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="banner-wrapper small-banner">
+        <img src="images/banner.jpg" alt="Banner Câu lạc bộ Tin học Trẻ" class="banner-img">
+        <div class="banner-overlay"></div>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="hoatdong.html">Hoạt động</a></li>
+            <li><a href="dangky.html" class="active">Đăng ký</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <div class="section-badge badge-orange">Tham gia ngay</div>
+            <h2>Biểu mẫu đăng ký tham gia Câu lạc bộ</h2>
+            <p style="margin-bottom: 25px; color: #555555;">🚀 Trở thành một phần của CLB Tin học Trẻ để nhận cơ hội thực chiến công nghệ cực thú vị. Vui lòng hoàn thành mẫu bên dưới!</p>
+
+            <form action="#" method="post" class="register-form card-form">
+                <div class="form-group">
+                    <label for="fullname">Họ và tên học sinh <span class="required">*</span></label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Nhập đầy đủ họ và tên của bạn" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group col-half">
+                        <label for="classname">Lớp <span class="required">*</span></label>
+                        <select id="classname" name="classname">
+                            <option value="10A1">10A1</option>
+                            <option value="10A2">10A2</option>
+                            <option value="11A4">11A4</option>
+                            <option value="12A1">12A1</option>
+                            <option value="khac">Lớp khác...</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group col-half">
+                        <label>Giới tính <span class="required">*</span></label>
+                        <div class="inline-options radio-box">
+                            <label class="radio-label">
+                                <input type="radio" name="gender" value="nam" checked>
+                                <span>Nam</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="gender" value="nu">
+                                <span>Nữ</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email liên hệ <span class="required">*</span></label>
+                    <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Kỹ năng / Sở thích của bạn (Có thể chọn nhiều):</label>
+                    <div class="checkbox-grid">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="skill" value="web">
+                            <span>💻 Thiết kế Web</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="skill" value="code">
+                            <span>⚡ Lập trình thuật toán</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="skill" value="ai">
+                            <span>🤖 Trí tuệ nhân tạo (AI)</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="skill" value="media">
+                            <span>🎨 Thiết kế đồ họa & Video</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="reason">Lý do bạn muốn gia nhập CLB?</label>
+                    <textarea id="reason" name="reason" rows="4" placeholder="Ví dụ: Mong muốn làm quen với lập trình web và gặp gỡ các bạn có chung đam mê..."></textarea>
+                </div>
+
+                <div class="btn-container">
+                    <button type="submit" class="btn-submit">🚀 ĐĂNG KÝ NGAY</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Câu lạc bộ Tin học Trẻ | Thực hiện: Nguyễn Văn A - Lớp 10A1</p>
+        <p>Liên hệ: clbtinhoctre@school.edu.vn | Hotline: 090 123 4567</p>
+    </footer>
+
+</body>
+</html>
